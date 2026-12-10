@@ -1,4 +1,4 @@
-# Asynchronous High-Frequency Telemetry & Logging Framework
+# Pulse Core – High-Performance On Device Telemetry Engine
 
 * A lightweight, zero-dependency, asynchronous telemetry logging framework developed in C++ and Python that works over UDP without blocking your main application loop. 
 * Designed for resource-constrained systems (like embedded boards or real-time controllers),the framework can handle fast logging streams (tested down to **5ms task intervals**) with zero jitter or performance penalties on the primary application loop. It achieves this by decoupling logging operations into an asynchronous **Producer-Consumer** architecture over local or remote UDP transport layers.
